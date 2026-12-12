@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="../xsl/rss.xsl" type="text/xsl" media="screen"?>
+<rss version="2.0">
+   <channel>
+      <title>GovCERT.HK - Security Alerts</title>
+      <description>GovCERT.HK - Security Alerts</description>
+      <language>en</language>
+      <copyright>Copyright, www.govcert.gov.hk</copyright>
+      <webMaster>cert@govcert.gov.hk</webMaster><!--new item-->
+                <item>
+                    <title>Security Alert (A26-12-11): Vulnerability in Juniper Networks Junos OS Evolved</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2232</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2232</link>
+                    <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Juniper Networks has published a security advisory to address a vulnerability in Juniper Networks Junos OS Evolved.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-10): Vulnerability in Microsoft Windows</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2231</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2231</link>
+                    <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Microsoft has released a security update to address a vulnerability in Microsoft Windows.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-12-09): Vulnerability in Microsoft Exchange Server</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2230</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2230</link>
+                    <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Microsoft has released a security update to address a vulnerability in Microsoft Exchange Server.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-08): Multiple Vulnerabilities in Synology Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2229</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2229</link>
+                    <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Synology has released security updates to address multiple vulnerabilities in several Synology products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-07): Vulnerability in F5 Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2228</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2228</link>
+                    <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published a security advisory to address a vulnerability in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-06): Multiple Vulnerabilities in Android Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2227</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2227</link>
+                    <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Android has released security updates to address multiple vulnerabilities in several Android products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-05): Multiple Vulnerabilities in F5 BIG-IP</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2226</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2226</link>
+                    <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published security advisories to address multiple vulnerabilities in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-04): Multiple Vulnerabilities in OpenSSL</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2225</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2225</link>
+                    <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                OpenSSL has released 3.0.24, 3.5.10, 4.0.4 and 4.1.1 to fix the vulnerabilities in various versions of OpenSSL.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-03): Multiple Vulnerabilities in Google Chrome</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2224</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2224</link>
+                    <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Google released a security update to address multiple vulnerabilities in Google Chrome.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-02): Vulnerability in F5 BIG-IP DNS</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2223</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2223</link>
+                    <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published a security advisory to address a vulnerability in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-12-01): Vulnerability in F5 BIG-IP</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2222</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2222</link>
+                    <pubDate>Tue, 01 Dec 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published a security advisory to address a vulnerability in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-66): Multiple Vulnerabilities in SonicWall Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2221</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2221</link>
+                    <pubDate>Mon, 30 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                SonicWall released security advisories to address multiple vulnerabilities in SonicWall systems.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-65): Multiple Vulnerabilities in GeoServer</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2220</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2220</link>
+                    <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                GeoServer has released security updates to address multiple vulnerabilities in several GeoServer products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-64): Vulnerability in Linux Kernel</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2219</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2219</link>
+                    <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                A vulnerability ("NFS2ROOT") is found in the Linux kernel's Network File System server (nfsd).
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-63): Vulnerability in Drupal Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2218</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2218</link>
+                    <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Drupal has released a security update to address a vulnerability in several Drupal products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-62): Multiple Vulnerabilities in Gitlab Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2217</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2217</link>
+                    <pubDate>Fri, 27 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Gitlab has released security updates to address multiple vulnerabilities in several Gitlab products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-61): Vulnerability in Microsoft Product</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2216</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2216</link>
+                    <pubDate>Wed, 25 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Microsoft has released a security update to address a vulnerability in several Microsoft products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-60): Multiple Vulnerabilities in FireFox</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2215</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2215</link>
+                    <pubDate>Wed, 25 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Mozilla has published the advisories (MFSA2026-131, MFSA2026-132 and MFSA2026-133) to address multiple vulnerabilities in Firefox.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-59): Multiple Vulnerabilities in OpenSSL</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2214</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2214</link>
+                    <pubDate>Wed, 25 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                OpenSSL has released 1.1.1zk, 3.0.24, 3.5.10, 4.0.4 and 4.1.1 to fix the vulnerabilities in various versions of OpenSSL.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-58): Multiple Vulnerabilities in VMware Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2213</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2213</link>
+                    <pubDate>Wed, 25 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                VMware has published a security advisory to address multiple vulnerabilities in VMware Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-57): Vulnerability in F5 Nginx</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2212</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2212</link>
+                    <pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published a security advisory to address a vulnerability in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-56): Vulnerability in F5 BIG-IP</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2211</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2211</link>
+                    <pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                F5 has published a security advisory to address a vulnerability in F5 Products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-55): Vulnerability in Google Chrome</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2210</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2210</link>
+                    <pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Google released a security update to address a vulnerability in Google Chrome.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-54): Vulnerability in Cisco Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2209</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2209</link>
+                    <pubDate>Tue, 24 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Cisco has released a security update to address a vulnerability in Cisco devices and software.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-53): Vulnerability in Synology Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2208</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2208</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Synology has released a security update to address a vulnerability in several Synology products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-52): Multiple Vulnerabilities in Cisco Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2207</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2207</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Cisco has released security updates to address multiple vulnerabilities in several Cisco devices and software.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-51): Multiple Vulnerabilities in Splunk Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2206</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2206</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Splunk has released security updates to address multiple vulnerabilities in several Splunk products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-50): Multiple Vulnerabilities in Palo Alto Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2205</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2205</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Palo Alto has published the security advisories to address multiple vulnerabilities in several Palo Alto products.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-49): Vulnerability in Microsoft Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2204</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2204</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Microsoft has released a security update to address a vulnerability in several Microsoft products or components.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-48): Multiple Vulnerabilities in Microsoft Edge</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2203</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2203</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Microsoft has released security updates to address multiple vulnerabilities in Microsoft Edge.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-47): Multiple Vulnerabilities in Citrix XenServer</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2202</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2202</link>
+                    <pubDate>Mon, 23 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+                        <![CDATA[
+                            <p class="text-content">
+                                Citrix has released security updates to address multiple vulnerabilities in Citrix XenServer.
+                            </p>
+                        ]]>
+                    </description>
+                </item>
+            
+			<item>
+                    <title>High Threat Security Alert (A26-11-46): Multiple Vulnerabilities in VMware Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2201</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2201</link>
+                    <pubDate>Fri, 20 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                VMware has published a security advisory to address multiple vulnerabilities in VMware Products.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-45): Multiple Vulnerabilities in PHP</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2200</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2200</link>
+                    <pubDate>Fri, 20 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                PHP has released security updates to address multiple vulnerabilities in PHP.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-44): Multiple Vulnerabilities in Drupal Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2199</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2199</link>
+                    <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Drupal has released security updates to address multiple vulnerabilities in several Drupal products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-43): Multiple Vulnerabilities in Gitlab Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2198</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2198</link>
+                    <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Gitlab has released security updates to address multiple vulnerabilities in several Gitlab products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-42): Multiple Vulnerabilities in Cisco Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2197</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2197</link>
+                    <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Cisco has released security updates to address multiple vulnerabilities in several Cisco devices and software.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-41): Multiple Vulnerabilities in F5 Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2196</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2196</link>
+                    <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                F5 has published security advisories to address multiple vulnerabilities in F5 Products.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-40): Multiple Vulnerabilities in Synology Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2195</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2195</link>
+                    <pubDate>Thu, 19 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Synology has released security updates to address multiple vulnerabilities in several Synology products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-39): Multiple Vulnerabilities in OpenSSL</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2194</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2194</link>
+                    <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                OpenSSL has released patches to fix the vulnerabilities in various versions of OpenSSL.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-38): Multiple Vulnerabilities in FireFox</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2193</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2193</link>
+                    <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Mozilla has published the advisory (MFSA2026-130) to address multiple vulnerabilities in Firefox.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-37): Vulnerability in F5 Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2192</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2192</link>
+                    <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                F5 has published security advisories to address multiple vulnerabilities in F5 Products.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-36): Multiple Vulnerabilities in Google Chrome</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2191</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2191</link>
+                    <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Google released a security update to address multiple vulnerabilities in Google Chrome.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-35): Multiple Vulnerabilities in Oracle Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2190</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2190</link>
+                    <pubDate>Wed, 18 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Oracle has released the Critical Security Patch Update Advisory with collections of patches for multiple security vulnerabilities found in various Oracle products.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-34): Multiple Vulnerabilities in Microsoft Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2189</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2189</link>
+                    <pubDate>Tue, 17 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Microsoft has released security updates to address multiple vulnerabilities in several Microsoft products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>Security Alert (A26-11-33): Vulnerability in Juniper Networks Junos OS Evolved</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2188</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2188</link>
+                    <pubDate>Tue, 17 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Juniper Networks has published a security advisory to address a vulnerability in Juniper Networks Junos OS Evolved.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-32): Multiple Vulnerabilities in PostgreSQL Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2187</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2187</link>
+                    <pubDate>Tue, 17 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Postgresql has released security updates to address multiple vulnerabilities in several Postgresql products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+                <item>
+                    <title>High Threat Security Alert (A26-11-31): Multiple Vulnerabilities in Check Point Products</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2186</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2186</link>
+                    <pubDate>Tue, 17 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Check Point has released security updates to address multiple vulnerabilities in several Check Point products or components.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+			<item>
+                    <title>High Threat Security Alert (A26-11-30): Multiple Vulnerabilities in Microsoft Edge</title>
+                    <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2185</guid>
+                    <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2185</link>
+                    <pubDate>Mon, 16 Nov 2026 12:00:00 +0800</pubDate>
+                    <description>
+					<![CDATA[						
+						<p class="text-content">
+                                Microsoft has released security updates to address multiple vulnerabilities in Microsoft Edge.
+                            </p>
+					]]>
+                </description>
+                </item>
+            
+			<item>
+                <title>Security Alert (A26-11-29): Multiple Vulnerabilities in Node.js</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2184</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2184</link>
+                <pubDate>Fri, 13 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Nodejs has released security updates to address multiple vulnerabilities in several Nodejs products or components.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-28): Multiple Vulnerabilities in Citrix Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2183</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2183</link>
+                <pubDate>Fri, 13 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Citrix has released security updates to address multiple vulnerabilities in several Citrix products or components.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-27): Multiple Vulnerabilities in Google Chrome</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2182</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2182</link>
+                <pubDate>Fri, 13 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Google released a security update to address multiple vulnerabilities in Google Chrome.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-26): Multiple Vulnerabilities in Fortinet Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2181</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2181</link>
+                <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Fortinet released security advisories to address multiple vulnerabilities in Fortinet systems.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-25): Vulnerability in F5 Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2180</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2180</link>
+                <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            F5 has published a security advisory to address a vulnerability in F5 Products.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-24): Multiple Vulnerabilities in Apache HTTP Server</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2179</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2179</link>
+                <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            The Apache Software Foundation released a security update to address multiple vulnerabilities in the HTTP Server and its modules.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-23): Multiple Vulnerabilities in Palo Alto Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2178</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2178</link>
+                <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Palo Alto has published the security advisories to address multiple vulnerabilities in several Palo Alto products.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-22): Multiple Vulnerabilities in Microsoft Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2177</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2177</link>
+                <pubDate>Thu, 12 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Microsoft has released security updates to address multiple vulnerabilities in several Microsoft products or components.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-21): Multiple Vulnerabilities in Synology Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2176</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2176</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Synology has published a security advisory to address multiple vulnerabilities in various versions of DiskStation Manager (DSM).
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-20): Multiple Vulnerabilities in OpenSSL</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2175</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2175</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            OpenSSL has released 3.5.10, 4.0.4 and 4.1.1 to fix the vulnerabilities in various versions of OpenSSL.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-19): Multiple Vulnerabilities in Ivanti Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2174</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2174</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Ivanti has released security advisories to address the vulnerabilities in Ivanti products.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-18): Multiple Vulnerabilities in FireFox</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2173</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2173</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Mozilla has published the advisories (MFSA2026-125, MFSA2026-126 and MFSA2026-127) to address multiple vulnerabilities in Firefox.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-17): Vulnerability in F5 Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2172</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2172</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            F5 has published a security advisory to address a vulnerability in F5 Products.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-16): Multiple Vulnerabilities in Juniper Networks Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2171</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2171</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Juniper Networks has published security advisories to address multiple vulnerabilities in Juniper Networks Products.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-15): Multiple Vulnerabilities in Microsoft Products (November 2026)</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2170</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2170</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Microsoft has released security updates addressing multiple vulnerabilities which affect several Microsoft products or components. The list of security updates can be found at:
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-14): Multiple Vulnerabilities in Apple Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2169</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2169</link>
+                <pubDate>Wed, 11 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Apple has released iOS 18.7.12, iPadOS 18.7.12, iOS 26.7.3, iPadOS 26.7.3, macOS Golden Gate 27.2.1, macOS Tahoe 26.7.3, macOS Sequoia 15.8.3, watchOS 27.2.1 and visionOS 27.2.1 to fix the vulnerabilities in various Apple devices.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-13): Vulnerability in Veeam Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2168</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2168</link>
+                <pubDate>Tue, 10 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Veeam has released a security update to address a vulnerability in several Veeam products or components.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>Security Alert (A26-11-12): Multiple Vulnerabilities in Google Chrome</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2167</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2167</link>
+                <pubDate>Tue, 10 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            Google released a security update to address multiple vulnerabilities in Google Chrome.
+                        </p>
+					]]>
+                </description>
+            </item>
+        
+            <item>
+                <title>High Threat Security Alert (A26-11-11): Multiple Vulnerabilities in SonicWall Products</title>
+                <guid>https://www.govcert.gov.hk/en/alerts_detail.php?id=2166</guid>
+                <link>https://www.govcert.gov.hk/en/alerts_detail.php?id=2166</link>
+                <pubDate>Mon, 09 Nov 2026 12:00:00 +0800</pubDate>
+                <description>
+					<![CDATA[						
+						<p class="text-content">
+                            SonicWall released security advisories to address multiple vulnerabilities in SonicWall systems.
+                        </p>
+					]]>
+                </description>
+            </item>
+   </channel>
+</rss>

@@ -1,0 +1,6 @@
+asset_id,system_name,business_unit,software_component,installed_version,criticality,owner_email
+SIM-001,Simulated Web Gateway,Digital Banking,Apache HTTP Server,2.4.62,High,web-platform-owner@example.invalid
+SIM-002,Simulated API Gateway,Digital Banking,Nginx Reverse Proxy,1.27.3,High,api-platform-owner@example.invalid
+SIM-003,Simulated Customer Database,Core Banking,Oracle Database,19c,Critical,database-owner@example.invalid
+SIM-004,Simulated Security Service,Security,OpenSSL,3.0.15,High,security-platform-owner@example.invalid
+SIM-005,Simulated Application Service,Technology,Spring Framework,6.1.14,Medium,application-owner@example.invalid

@@ -1,0 +1,7 @@
+streamlit>=1.37,<2
+pandas>=2.0,<3
+transformers>=4.44,<5
+torch>=2.2,<3
+accelerate>=0.33,<2
+sentencepiece>=0.2,<1
+protobuf>=4.25,<7

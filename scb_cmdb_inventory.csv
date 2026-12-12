@@ -1,0 +1,81 @@
+asset_id,system_name,business_unit,system_type,vendor_name,software_component,installed_version,criticality,owner_email
+SCB-HK-001,Mox Retail e-Banking Gateway,Virtual Banking,In-House Core,Standard Chartered,Apache HTTP Server,2.4.49,Tier-1 (Critical),core-banking@sc.com
+SCB-HK-002,Zodia Custody Partner API Gateway,Digital Assets,Third-Party Integration,Zodia Custody,Nginx Reverse Proxy,1.20.1,Tier-1 (Critical),custody-ops@sc.com
+SCB-HK-003,Staff Medical Benefits Claims App,Human Resources,External SaaS Vendor,MediCare HK Solutions,Spring Framework (Log4j),2.14.1,Tier-3 (Vendor App),hr-benefits@sc.com
+SCB-HK-004,SME Wealth Management API,Commercial Banking,In-House,Standard Chartered,Node.js Express,16.14.0,Tier-2 (High),wealth-tech@sc.com
+SCB-HK-005,Global Regulatory Reporting Database,GRC & Compliance,Enterprise Software,Oracle Corp,Oracle Database,19c,Tier-2 (High),grc-sys@sc.com
+SCB-HK-006,Credit Card Statement Parser 6,Retail Banking,In-House,Standard Chartered,Oracle WebLogic,12.2.1.3,Tier-3 (Medium),retail-banking-ops@sc.com
+SCB-HK-007,Core Kubernetes Ingress Gateway,Enterprise IT Operations,Infrastructure Core,Standard Chartered,Redis Cache,6.0.5,Tier-2 (High),infra-ops@sc.com
+SCB-HK-008,Personal Loan Application Engine 8,Retail Banking,Infrastructure Core,Standard Chartered,Apache Solr,8.11.1,Tier-1 (Critical),retail-banking-ops@sc.com
+SCB-HK-009,Employee Onboarding Linux Hub,Human Resources,Regulatory Integration,Standard Chartered,Linux Kernel,5.4.120,Tier-1 (Critical),hr-tech@sc.com
+SCB-HK-010,Regulatory Report Archiver 10,GRC & Compliance,In-House,Standard Chartered,Python Flask (Werkzeug),2.0.1,Tier-3 (Medium),grc-sys@sc.com
+SCB-HK-011,RTGS Settlement Interface 11,Treasury Operations,External SaaS Vendor,SAP,Jenkins CI/CD,2.303.1,Tier-1 (Critical),treasury-ops@sc.com
+SCB-HK-012,Batch Processing Queue Manager,Core Banking Tech,External SaaS Vendor,Red Hat,Nginx Reverse Proxy,1.18.0,Tier-2 (High),core-banking@sc.com
+SCB-HK-013,SME Trade Portal 13,Commercial Banking,Enterprise Software,IBM,Apache HTTP Server,2.4.52,Tier-2 (High),comm-banking-ops@sc.com
+SCB-HK-014,Payroll Integration 14,Human Resources,External SaaS Vendor,Oracle Corp,Node.js Express,16.14.0,Tier-1 (Critical),hr-tech@sc.com
+SCB-HK-015,FPS Clearing Gateway #15,Global Transaction Banking,Enterprise Software,F5 Networks,Nginx Reverse Proxy,1.21.4,Tier-2 (High),gtb-ops@sc.com
+SCB-HK-016,SWIFT Spring Router Node 16,Global Transaction Banking,Third-Party Integration,Zodia Custody,Spring Framework (Log4j),2.14.1,Tier-2 (High),gtb-ops@sc.com
+SCB-HK-017,Enterprise Jenkins Build Agent,Enterprise IT Operations,External SaaS Vendor,IBM,Redis Cache,6.2.6,Tier-2 (High),infra-ops@sc.com
+SCB-HK-018,Mox Card Issuance Processor 18,Virtual Banking,Regulatory Integration,Standard Chartered,Oracle WebLogic,12.2.1.4,Tier-3 (Medium),virtual-banking-tech@sc.com
+SCB-HK-019,SWIFT Apache Router Node 19,Global Transaction Banking,In-House,Standard Chartered,Apache Solr,8.8.2,Tier-1 (Critical),gtb-ops@sc.com
+SCB-HK-020,Auditing Evidence Logger Kubernetes,GRC & Compliance,Third-Party Integration,Oracle Corp,Kubernetes Kubelet,1.21.2,Tier-2 (High),grc-sys@sc.com
+SCB-HK-021,Corporate Office Facility Reservation System,Corporate Services,In-House Core,Standard Chartered,Redis Cache,6.2.6,Tier-2 (High),corp-services-it@sc.com
+SCB-HK-022,Auditing Evidence Logger RabbitMQ,GRC & Compliance,Enterprise Software,Finastra,RabbitMQ,3.8.14,Tier-2 (High),grc-sys@sc.com
+SCB-HK-023,Onboarding Document OCR Parser,Digital Onboarding,Third-Party Integration,Atlassian,OpenSSL,3.0.0,Tier-3 (Medium),ekyc-tech@sc.com
+SCB-HK-024,Equities Matching Engine API,Financial Markets,External SaaS Vendor,Zodia Custody,Apache Kafka,2.8.0,Tier-3 (Medium),fm-tech@sc.com
+SCB-HK-025,Regulatory Report Archiver 25,GRC & Compliance,In-House Core,Standard Chartered,Oracle WebLogic,14.1.1,Tier-1 (Critical),grc-sys@sc.com
+SCB-HK-026,Mox Django Microservice #26,Virtual Banking,Infrastructure Core,Standard Chartered,Django Framework,3.2.5,Tier-2 (High),virtual-banking-tech@sc.com
+SCB-HK-027,Employee Onboarding Python Hub,Human Resources,In-House,Standard Chartered,Python Flask (Werkzeug),1.1.2,Tier-1 (Critical),hr-tech@sc.com
+SCB-HK-028,Market Telemetry Log Hub,Financial Markets,In-House Core,Standard Chartered,Python Flask (Werkzeug),2.2.2,Tier-2 (High),fm-tech@sc.com
+SCB-HK-029,Corporate Office Facility Reservation System,Corporate Services,Regulatory Integration,Standard Chartered,Nginx Reverse Proxy,1.21.4,Tier-2 (High),corp-services-it@sc.com
+SCB-HK-030,Regulatory Report Archiver 30,GRC & Compliance,In-House Core,Standard Chartered,Redis Cache,6.0.5,Tier-2 (High),grc-sys@sc.com
+SCB-HK-031,Market Telemetry Log Hub,Financial Markets,Third-Party Integration,SWIFT,Microsoft IIS Server,10.0,Tier-2 (High),fm-tech@sc.com
+SCB-HK-032,FX Spot Trading Interface,Financial Markets,Enterprise Software,Finastra,Kubernetes Ingress,1.1.0,Tier-2 (High),fm-tech@sc.com
+SCB-HK-033,SME Trade Portal 33,Commercial Banking,Infrastructure Core,Standard Chartered,Active Directory,2016,Tier-2 (High),comm-banking-ops@sc.com
+SCB-HK-034,SWIFT Kubernetes Router Node 34,Global Transaction Banking,Regulatory Integration,Standard Chartered,Kubernetes Ingress,1.2.1,Tier-3 (Medium),gtb-ops@sc.com
+SCB-HK-035,HKID Verification Web Service,Digital Onboarding,Enterprise Software,Sensetime HK,Nginx Reverse Proxy,1.21.4,Tier-3 (Medium),ekyc-tech@sc.com
+SCB-HK-036,e-KYC Face Matcher Gateway,Digital Onboarding,Third-Party Integration,Cisco Systems,Redis Cache,6.2.6,Tier-1 (Critical),ekyc-tech@sc.com
+SCB-HK-037,Enterprise Jenkins Build Agent,Enterprise IT Operations,In-House Core,Standard Chartered,Apache Solr,9.0.0,Tier-1 (Critical),infra-ops@sc.com
+SCB-HK-038,e-KYC Face Matcher Gateway,Digital Onboarding,In-House,Standard Chartered,Apache Tomcat,9.0.58,Tier-2 (High),ekyc-tech@sc.com
+SCB-HK-039,Multinational Liquidity Manager 39,Commercial Banking,Third-Party Integration,Zodia Custody,Linux Kernel,5.10.43,Tier-2 (High),comm-banking-ops@sc.com
+SCB-HK-040,Corporate Office Facility Reservation System,Corporate Services,Enterprise Software,SWIFT,IBM WebSphere MQ,8.0.0,Tier-1 (Critical),corp-services-it@sc.com
+SCB-HK-041,Auditing Evidence Logger Python,GRC & Compliance,Regulatory Integration,Standard Chartered,Python Flask (Werkzeug),2.0.1,Tier-2 (High),grc-sys@sc.com
+SCB-HK-042,Bond Trading Ledger 42,Treasury Operations,Infrastructure Core,Standard Chartered,IBM WebSphere MQ,9.2.0,Tier-3 (Medium),treasury-ops@sc.com
+SCB-HK-043,FX Spot Trading Interface,Financial Markets,Enterprise Software,Broadridge,Apache Tomcat,8.5.60,Tier-3 (Medium),fm-tech@sc.com
+SCB-HK-044,FPS Clearing Gateway #44,Global Transaction Banking,Regulatory Integration,Standard Chartered,RabbitMQ,3.9.5,Tier-1 (Critical),gtb-ops@sc.com
+SCB-HK-045,e-KYC Face Matcher Gateway,Digital Onboarding,External SaaS Vendor,SWIFT,Nginx Reverse Proxy,1.20.1,Tier-1 (Critical),ekyc-tech@sc.com
+SCB-HK-046,SME Trade Portal 46,Commercial Banking,External SaaS Vendor,Red Hat,OpenSSH,8.2p1,Tier-2 (High),comm-banking-ops@sc.com
+SCB-HK-047,Central AD Domain Server,Enterprise IT Operations,In-House,Standard Chartered,OpenSSL,3.0.0,Tier-2 (High),infra-ops@sc.com
+SCB-HK-048,Bond Trading Ledger 48,Treasury Operations,In-House Core,Standard Chartered,Microsoft IIS Server,10.0,Tier-2 (High),treasury-ops@sc.com
+SCB-HK-049,Retail Mortgage Calculator 49,Retail Banking,In-House Core,Standard Chartered,Spring Framework (Log4j),2.14.1,Tier-3 (Medium),retail-banking-ops@sc.com
+SCB-HK-050,Account Balance Cache,Core Banking Tech,Enterprise Software,Cisco Systems,Nginx Reverse Proxy,1.20.1,Tier-3 (Medium),core-banking@sc.com
+SCB-HK-051,Payroll Integration 51,Human Resources,External SaaS Vendor,Finastra,Elasticsearch,7.15.0,Tier-1 (Critical),hr-tech@sc.com
+SCB-HK-052,Employee Onboarding Nginx Hub,Human Resources,In-House Core,Standard Chartered,Nginx Reverse Proxy,1.21.4,Tier-3 (Medium),hr-tech@sc.com
+SCB-HK-053,OTC Crypto Exchange API 53,Digital Assets,Regulatory Integration,Standard Chartered,Active Directory,2022,Tier-2 (High),custody-ops@sc.com
+SCB-HK-054,RTGS Settlement Interface 54,Treasury Operations,In-House,Standard Chartered,Kubernetes Ingress,1.1.0,Tier-2 (High),treasury-ops@sc.com
+SCB-HK-055,Enterprise Jenkins Build Agent,Enterprise IT Operations,In-House Core,Standard Chartered,Apache HTTP Server,2.4.52,Tier-2 (High),infra-ops@sc.com
+SCB-HK-056,SWIFT Docker Router Node 56,Global Transaction Banking,External SaaS Vendor,Oracle Corp,Docker Engine,20.10.7,Tier-1 (Critical),gtb-ops@sc.com
+SCB-HK-057,Central AD Domain Server,Enterprise IT Operations,Infrastructure Core,Standard Chartered,Apache Tomcat,9.0.41,Tier-1 (Critical),infra-ops@sc.com
+SCB-HK-058,Core Kubernetes Ingress Gateway,Enterprise IT Operations,Third-Party Integration,Sensetime HK,Spring Framework (Log4j),2.16.0,Tier-1 (Critical),infra-ops@sc.com
+SCB-HK-059,Corporate Office Facility Reservation System,Corporate Services,In-House Core,Standard Chartered,Django Framework,3.2.5,Tier-3 (Medium),corp-services-it@sc.com
+SCB-HK-060,OTC Crypto Exchange API 60,Digital Assets,Enterprise Software,Sensetime HK,Linux Kernel,4.19.190,Tier-1 (Critical),custody-ops@sc.com
+SCB-HK-061,Risk Matrix Modeler 61,GRC & Compliance,In-House Core,Standard Chartered,Kubernetes Ingress,1.1.0,Tier-1 (Critical),grc-sys@sc.com
+SCB-HK-062,Market Telemetry Log Hub,Financial Markets,Third-Party Integration,IBM,Django Framework,3.2.5,Tier-3 (Medium),fm-tech@sc.com
+SCB-HK-063,SC Robo-Advisor DB Connector,Wealth Management,External SaaS Vendor,Oracle Corp,Spring Framework (Log4j),2.15.0,Tier-2 (High),wealth-tech@sc.com
+SCB-HK-064,Regulatory Report Archiver 64,GRC & Compliance,In-House,Standard Chartered,Node.js Express,18.2.0,Tier-3 (Medium),grc-sys@sc.com
+SCB-HK-065,Staff Leave Scheduler 65,Human Resources,External SaaS Vendor,Sensetime HK,Apache Kafka,3.0.0,Tier-2 (High),hr-tech@sc.com
+SCB-HK-066,HKID Verification Web Service,Digital Onboarding,Enterprise Software,Atlassian,Linux Kernel,5.4.120,Tier-3 (Medium),ekyc-tech@sc.com
+SCB-HK-067,Treasury Reserve Calculator 67,Treasury Operations,Infrastructure Core,Standard Chartered,Apache Tomcat,9.0.41,Tier-3 (Medium),treasury-ops@sc.com
+SCB-HK-068,Auditing Evidence Logger Microsoft,GRC & Compliance,In-House Core,Standard Chartered,Microsoft IIS Server,8.5,Tier-1 (Critical),grc-sys@sc.com
+SCB-HK-069,SWIFT Elasticsearch Router Node 69,Global Transaction Banking,Infrastructure Core,Standard Chartered,Elasticsearch,7.10.2,Tier-3 (Medium),gtb-ops@sc.com
+SCB-HK-070,Employee Onboarding FastAPI Hub,Human Resources,In-House Core,Standard Chartered,FastAPI,0.68.0,Tier-3 (Medium),hr-tech@sc.com
+SCB-HK-071,Corporate Account Invoicing Jenkins Hub,Commercial Banking,In-House Core,Standard Chartered,Jenkins CI/CD,2.303.1,Tier-3 (Medium),comm-banking-ops@sc.com
+SCB-HK-072,OTC Crypto Exchange API 72,Digital Assets,In-House Core,Standard Chartered,OpenSSH,8.2p1,Tier-2 (High),custody-ops@sc.com
+SCB-HK-073,Mox Python Microservice #73,Virtual Banking,External SaaS Vendor,Red Hat,Python Flask (Werkzeug),1.1.2,Tier-1 (Critical),virtual-banking-tech@sc.com
+SCB-HK-074,Account Balance Cache,Core Banking Tech,Infrastructure Core,Standard Chartered,Microsoft IIS Server,10.0,Tier-1 (Critical),core-banking@sc.com
+SCB-HK-075,Intranet SharePoint Proxy,Corporate Services,External SaaS Vendor,SAP,Apache Kafka,3.0.0,Tier-1 (Critical),corp-services-it@sc.com
+SCB-HK-076,Multinational Liquidity Manager 76,Commercial Banking,Third-Party Integration,Finastra,Apache Kafka,2.8.0,Tier-3 (Medium),comm-banking-ops@sc.com
+SCB-HK-077,Equities Matching Engine API,Financial Markets,Enterprise Software,Broadridge,Docker Engine,19.03.15,Tier-2 (High),fm-tech@sc.com
+SCB-HK-078,Account Balance Cache,Core Banking Tech,External SaaS Vendor,Finastra,Apache Kafka,2.8.0,Tier-3 (Medium),core-banking@sc.com
+SCB-HK-079,Staff Travel Booking Integrator,Corporate Services,In-House Core,Standard Chartered,FastAPI,0.65.0,Tier-2 (High),corp-services-it@sc.com
+SCB-HK-080,SME Trade Portal 80,Commercial Banking,External SaaS Vendor,SAP,Redis Cache,6.2.6,Tier-2 (High),comm-banking-ops@sc.com
