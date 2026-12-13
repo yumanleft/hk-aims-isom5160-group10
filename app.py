@@ -198,10 +198,12 @@ st.sidebar.caption(
     "It is not saved to GitHub. Do not upload a real sensitive CMDB to "
     "this public course demo."
 )
+uploader_version = st.session_state.get("cmdb_uploader_version", 0)
 uploaded_cmdb = st.sidebar.file_uploader(
     "Upload updated CMDB CSV",
     type=["csv"],
     help="Required columns: " + ", ".join(CMDB_COLUMNS),
+    key=f"cmdb_uploader_{uploader_version}",
 )
 if uploaded_cmdb is not None:
     content = uploaded_cmdb.getvalue()
@@ -234,6 +236,9 @@ if "uploaded_cmdb_df" in st.session_state:
             "uploaded_cmdb_error",
         ]:
             st.session_state.pop(key, None)
+        # Change the widget key so Streamlit clears the uploaded file;
+        # otherwise the same file is reapplied on the next rerun.
+        st.session_state["cmdb_uploader_version"] = uploader_version + 1
         clear_analysis()
         st.rerun()
 st.sidebar.download_button(
