@@ -27,7 +27,7 @@ from data_updates import (
     parse_uploaded_cmdb,
     validate_cmdb_frame,
 )
-from fetch_hkcert import fetch_live_hkcert_bulletins
+from fetch_hkcert import fetch_live_govcert_bulletins, fetch_live_hkcert_bulletins
 from grc_mapping import BANKING_GRC_REGISTRY, normalise_label
 from triage_logic import build_action_report, choose_products, extract_cve_ids
 
@@ -290,7 +290,7 @@ with left:
     bulletins = st.session_state["bulletins"]
     input_mode = st.radio(
         "Input source",
-        ["Loaded advisory", "Fetch CVE by ID", "Paste advisory text"],
+        ["Loaded advisory", "Live GovCERT.HK feed", "Fetch CVE by ID", "Paste advisory text"],
         horizontal=True,
         on_change=clear_analysis,
     )
@@ -316,6 +316,52 @@ with left:
         vulnerability_id = "MANUAL-001"
         title = "Manual advisory"
         threat_text = ""
+    elif input_mode == "Live GovCERT.HK feed":
+        st.caption(
+            "Fetch the current English GovCERT.HK security-alert RSS feed. "
+            "The fixed snapshot remains available for reproducible testing."
+        )
+        if st.button("Fetch latest GovCERT.HK advisories", use_container_width=True):
+            try:
+                with st.spinner("Fetching live GovCERT.HK advisories..."):
+                    st.session_state["live_bulletins"] = fetch_live_govcert_bulletins()
+                clear_analysis()
+                st.success(
+                    f"Loaded {len(st.session_state['live_bulletins'])} live advisories."
+                )
+            except Exception as exc:
+                st.session_state.pop("live_bulletins", None)
+                clear_analysis()
+                st.error(str(exc))
+        live_bulletins = st.session_state.get("live_bulletins")
+        if live_bulletins is not None and not live_bulletins.empty:
+            live_options = [
+                f"{row.vulnerability_id} — {row.title}"
+                for row in live_bulletins.itertuples(index=False)
+            ]
+            selected_live = st.selectbox(
+                "Live GovCERT.HK advisory",
+                live_options,
+                on_change=clear_analysis,
+            )
+            live_row = live_bulletins.iloc[live_options.index(selected_live)]
+            vulnerability_id = str(live_row["vulnerability_id"])
+            title = str(live_row["title"])
+            threat_text = str(live_row["vulnerability_description"])
+            st.caption(
+                f"Published: {live_row['published_date']} | "
+                f"Source: {live_row['source_url']}"
+            )
+            st.text_area(
+                "Live advisory description",
+                value=threat_text,
+                height=180,
+                disabled=True,
+            )
+        else:
+            vulnerability_id = "GOVCERT-LIVE"
+            title = "Live GovCERT.HK advisory not fetched yet"
+            threat_text = ""
     elif input_mode == "Fetch CVE by ID":
         st.caption(
             "Fetch the current English CVE description from the public NVD API, "
