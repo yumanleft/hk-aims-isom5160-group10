@@ -71,3 +71,14 @@ This package fixes the app integration. It does not by itself provide:
 - presentation and video files.
 
 Those results must come from actually running the experiments.
+
+## CMDB upload and manual CVE update
+
+- Sidebar **Upload updated CMDB CSV** replaces the simulated CMDB for the
+  current browser session only after column/duplicate validation. Use
+  **Download CMDB template** for the required format and **Reset to simulated
+  CMDB** to restore the bundled inventory. Do not upload a real sensitive
+  CMDB to the public course demo.
+- Input source **Fetch CVE by ID** retrieves the current English CVE
+  description from the public NVD API for user review before triage.
+  **Paste advisory text** remains available if NVD is unavailable.
